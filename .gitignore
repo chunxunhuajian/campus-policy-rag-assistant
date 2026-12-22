@@ -1,0 +1,32 @@
+# 依赖与密钥
+.env
+.env.*
+*.key
+*.pem
+
+# Dify 本地部署数据
+dify/
+volumes/
+docker-compose.override.yaml
+
+# 知识库原文（不公开）
+知识库原始文档/
+*.pdf
+
+# 评测中间数据
+评测/中间数据/
+中间数据/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+~$*
+*.tmp
