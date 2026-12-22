@@ -52,7 +52,8 @@
 │   ├── 01-project-overview.md            # 项目总览与路线图
 │   └── 02-PRD-campus-policy-assistant-v1.0.md   # PRD：背景、目标与实测达成、方案设计、评测结果
 ├── dsl/
-│   └── README.md                         # Dify 应用 DSL 导出说明（导出后放此处）
+│   ├── campus-policy-rag-assistant.zip   # Dify 1.21 导出的应用包（manifest.yaml + app.yaml）
+│   └── README.md                         # 导出包内容与导入说明
 └── eval/
     ├── eval_clause_pool_v1.xlsx          # 615 条条款底表 + 116 条候选 + 配额规划
     ├── eval_dataset_50q_v1.xlsx          # 50 题评测集 / 评分表 / 基线成绩 / 指标说明
